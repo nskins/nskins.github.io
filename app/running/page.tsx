@@ -4,7 +4,7 @@ function RaceResultCard({ race } : { race: RaceResult }) {
     return (
         <div className="px-2 py-2 basis-full md:basis-1/2 lg:basis-1/3">
             <div className="py-2 shadow-xl h-full">
-                <div className="text-xl font-bold px-4">{race.name}</div>
+                <div className="text-xl text-white font-bold px-4 py-1 bg-slate-800">{race.name}</div>
                 <div className="text-l px-4"><strong>Date</strong>: {race.date}</div>
                 <div className="text-l px-4"><strong>Distance</strong>: {race.distance}</div>
                 <div className="text-l px-4"><strong>Time</strong>: {race.time}</div>
